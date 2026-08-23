@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+    <html lang="pt-BR">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport"content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="style.css">
+            <title> Madeira e Cia LTDA.</title>
+        </head>
+        <body>
+            <h1>Madeira e CIA LTDA.</h1>
+            <h2> Olá, seja bem vindo!</h2>
+            <div class="flexbox">
+                <h4> Dados da compra: </h4> 
+                <p> Por favor, insira seus dados</p> 
+                <form method="post" action="cia.php">
+                    nome: <br>
+                    <input name="txtNome"type="text" placeholder = "Digitar nome completo" required> <br>
+                    valor da compra: <br>
+                    <input name="txtValorCompra" type="text" placeholder = "Digitar o valor da compra" required> <br>
+                    forma de pagamento: <br>
+                    <input name="cmbPag" type="text" list="metodos" placeholder="Escolha um método de pagamento" required> <br>
+                        <datalist id="metodos">
+                                <option value="Depósito">
+                                <option value="Boleto">
+                                <option value="Cartão de Crédito">
+                        </datalist>
+                        <button type="submit" value="enviar"> Enviar</button>
+                </form>
+            </div>
+        </body>
+    </html>
+    
+
+    <!-- O formulario e a coleta de dados foi simples de realizar, inserindo 
+     num formulario os campos e, com ajuda da IA, pensei em inserir os valores
+     required e, para a forma de pagamento, criar opções possiveis. Caso o
+     usuario digite algo diferente, aparecerá a mensagem de invalidez.
+     Em PHP alterei o multiplicador que estava errado, consertando o desconto, 
+     adicionei number_format, como sugerido pela IA, para expresssar os valores decimais,
+     e digitei uma mensagem simples de valor final. -->
